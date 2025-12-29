@@ -13,7 +13,7 @@ The chain includes all chained exceptions, but the context is only extracted fro
 
 ## Requirements
 
-- PHP >= 7.0
+- PHP ^8.1
 
 ## Installation
 
